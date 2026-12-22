@@ -28,8 +28,8 @@ To write a Java program to find the **Longest Palindromic Substring** in a given
 ```JAVA
 /*
 Program to find Longest Palindromic Substring using Manacher's Algorithm
-Developed by: VENKATANATHAN P R
-Register Number: 212223240173
+Developed by: Gajalakshmi V
+Register Number: 212223040047
 */
 
 import java.util.Scanner;
