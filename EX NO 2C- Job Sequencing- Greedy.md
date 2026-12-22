@@ -33,8 +33,8 @@ The goal is to complete the maximum number of jobs with the **maximum total prof
 ```java
 /*
 Program to implement Job Sequencing using Greedy Approach
-Developed by: VENKATANATHAN P R
-Register Number: 212223240173
+Developed by: Gajalakshmi V
+Register Number: 212223040047
 */
 import java.util.*;
 
