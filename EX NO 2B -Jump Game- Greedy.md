@@ -27,8 +27,8 @@ Each element in the array represents the maximum number of steps you can move fo
 ```JAVA
 /*
 Program to implement Minimum Jumps to Reach End using Greedy Algorithm
-Developed by: VENKATANATHAN P R
-Register Number: 212223240173
+Developed by: Gajalakshmi V
+Register Number: 212223040047
 */
 import java.util.Scanner;
 
