@@ -41,8 +41,8 @@ The task is to print all positions where the pattern occurs in the text.
 ```java
 /*
 Program to implement Naive Pattern Matching
-Developed by: VENKATANATHAN P R  
-Register Number: 212223240173
+Developed by: Gajalakshmi V
+Register Number: 212223040047
 */
 
 import java.util.Scanner;
