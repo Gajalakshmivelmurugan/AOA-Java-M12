@@ -24,8 +24,8 @@ The goal is to maximise the number of content children.
 ```java
 /*
 Program to implement Assign Cookies using Greedy Algorithm
-Developed by: VENKATANATHAN P R
-Register Number:  212223240173
+Developed by: Gajalakshmi V
+Register Number:  212223040047
 */
 import java.util.*;
 
