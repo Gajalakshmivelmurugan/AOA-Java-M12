@@ -1,7 +1,5 @@
 # **EX 2C Job Sequencing using Greedy Approach**
 
-## **DATE: 16-09-2025**
-
 ## **AIM:**
 
 To write a Java program that schedules jobs using the Greedy Approach.
